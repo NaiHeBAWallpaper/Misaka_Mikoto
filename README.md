@@ -1,3 +1,5 @@
+![Misaka Mikoto wallpaper preview](assets/loading.jpg)
+
 # Misaka Mikoto
 
 A Blue Archive web wallpaper for Wallpaper Engine.
